@@ -1,0 +1,72 @@
+
+@@@ #1 disk_readblock: block 0
+
+@@@ #2 port 5555
+
+@@@ #3 disk_readblock: block 0
+
+@@@ #4 close 5
+
+@@@ #5 disk_readblock: block 0
+
+@@@ #6 close 6
+
+@@@ #7 disk_readblock: block 0
+
+@@@ #8 close 5
+
+@@@ #9 disk_readblock: block 0
+
+@@@ #10 close 6
+
+@@@ #11 disk_readblock: block 0
+
+@@@ #12 close 5
+
+@@@ #13 disk_readblock: block 0
+
+@@@ #14 close 6
+
+@@@ #15 disk_readblock: block 0
+
+@@@ #16 close 5
+
+@@@ #17 disk_readblock: block 0
+
+@@@ #18 close 6
+
+@@@ #19 disk_readblock: block 0
+
+@@@ #20 close 5
+
+@@@ #21 disk_readblock: block 0
+
+@@@ #22 close 6
+
+@@@ #23 disk_readblock: block 0
+
+@@@ #24 close 5
+
+@@@ #25 disk_readblock: block 0
+
+@@@ #26 close 6
+
+@@@ #27 disk_readblock: block 0
+
+@@@ #28 close 5
+
+@@@ #29 disk_readblock: block 0
+
+@@@ #30 close 6
+
+@@@ #31 disk_readblock: block 0
+
+@@@ #32 close 5
+
+@@@ #33 disk_readblock: block 0
+
+@@@ #34 close 6
+
+@@@ #35 disk_readblock: block 0
+
+@@@ #36 close 5

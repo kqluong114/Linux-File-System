@@ -1,0 +1,44 @@
+$5 = std::tuple containing = {[1] = "", [2] = -1, [3] = 0, 
+  [4] = std::unique_ptr<char []> = {get() = 0x0}}
+No symbol "reponse_str" in current context.
+$6 = "FS_CREATE user1 /dir d"
+$7 = "FS_CREATE user1 /dir d"
+Program not restarted.
+Starting program: /home/alexmitchell03/umich/eecs482/alexanm.kqluong.yeebenja.4/fs 7777
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7ffff7a2c640 (LWP 6749)]
+[Switching to Thread 0x7ffff7a2c640 (LWP 6749)]
+
+Thread 2 "fs" hit Breakpoint 1, parser[abi:cxx11](int) (sock1=5) at network2.cpp:588
+588	    if (response_str != message){
+$8 = "FS_CREATE user1 /dir d"
+589	      return response;
+`/home/alexmitchell03/umich/eecs482/alexanm.kqluong.yeebenja.4/fs' has changed; re-reading symbols.
+Starting program: /home/alexmitchell03/umich/eecs482/alexanm.kqluong.yeebenja.4/fs 7777
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7ffff7a2c640 (LWP 7044)]
+[Switching to Thread 0x7ffff7a2c640 (LWP 7044)]
+
+Thread 2 "fs" hit Breakpoint 1, parser[abi:cxx11](int) (sock1=5) at network2.cpp:588
+588	    if (response_str != message){
+$9 = "FS_CREATE user1 /dir d"
+589	      return response;
+$10 = "FS_CREATE user1 /dir d"
+$11 = 22
+$12 = 23
+Please answer y or n.
+`/home/alexmitchell03/umich/eecs482/alexanm.kqluong.yeebenja.4/fs' has changed; re-reading symbols.
+Starting program: /home/alexmitchell03/umich/eecs482/alexanm.kqluong.yeebenja.4/fs 7777
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7ffff7a2c640 (LWP 7654)]
+[Switching to Thread 0x7ffff7a2c640 (LWP 7654)]
+
+Thread 2 "fs" hit Breakpoint 1, parser[abi:cxx11](int) (sock1=5) at network2.cpp:588
+588	    if (response_str != message){
+$13 = 22
+$14 = 23
+$15 = "FS_CREATE user1 /dir d"
+$16 = "FS_CREATE user1 /dir d"
